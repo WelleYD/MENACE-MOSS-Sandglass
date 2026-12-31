@@ -1,0 +1,7 @@
+/out/
+/local-refs/
+/.vs/
+*.user
+*.suo
+bin/
+obj/

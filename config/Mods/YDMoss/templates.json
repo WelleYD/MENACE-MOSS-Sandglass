@@ -1,0 +1,106 @@
+{
+  "templatePatches": [
+    {
+      "templateType": "EntityTemplate",
+      "templateId": "player_vehicle.ydmoss_mbt",
+      "set": [
+        {
+          "op": "Set",
+          "fieldPath": "Prefabs",
+          "index": 0,
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "YDMoss/Hull"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "ModularVehicle",
+          "value": {
+            "kind": "TemplateReference",
+            "reference": {
+              "templateType": "ModularVehicleTemplate",
+              "templateId": "modular_vehicle_ydmoss_display"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "templateType": "VehicleItemTemplate",
+      "templateId": "vehicle.chassis_ydmoss_mbt",
+      "set": [
+        {
+          "op": "Set",
+          "fieldPath": "EntityTemplate",
+          "value": {
+            "kind": "TemplateReference",
+            "reference": {
+              "templateType": "EntityTemplate",
+              "templateId": "player_vehicle.ydmoss_mbt"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Icon",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "ydmoss/chassis"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconEquipment",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "ydmoss/chassis_equipment"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconEquipmentDisabled",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "ydmoss/chassis_equipment_disabled"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconSkillBar",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "ydmoss/chassis_bar"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "templateClones": [
+    {
+      "templateType": "EntityTemplate",
+      "sourceId": "player_vehicle.modular_mbt_battle_tank",
+      "cloneId": "player_vehicle.ydmoss_mbt"
+    },
+    {
+      "templateType": "VehicleItemTemplate",
+      "sourceId": "vehicle.chassis_mbt_battle_tank",
+      "cloneId": "vehicle.chassis_ydmoss_mbt"
+    },
+    {
+      "templateType": "ModularVehicleTemplate",
+      "sourceId": "modular_vehicle_battle_tank",
+      "cloneId": "modular_vehicle_ydmoss_display"
+    }
+  ]
+}

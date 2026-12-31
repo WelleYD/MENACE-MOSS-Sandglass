@@ -1,0 +1,1742 @@
+{
+  "templatePatches": [
+    {
+      "templateType": "AccessoryTemplate",
+      "templateId": "accessory.yd_vehicle_auto_fire_safety",
+      "set": [
+        {
+          "op": "Set",
+          "fieldPath": "SlotType",
+          "value": {
+            "kind": "Enum",
+            "enumType": "ItemSlot",
+            "enumValue": "VehicleAccessory"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Id",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "accessory.yd_vehicle_auto_fire_safety"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Category",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "Enum",
+            "enumType": "LocaCategory",
+            "enumValue": "Items"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_FieldName",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Title"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Automatic Fire Extinguisher"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Id",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "accessory.yd_vehicle_auto_fire_safety"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Category",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "Enum",
+            "enumType": "LocaCategory",
+            "enumValue": "Items"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_FieldName",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Description"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Frontier tankers have an old saying. Armor keeps trouble out, but it also keeps the fire in.\n\nAutomatically extinguishes small, medium and large fires. Unlimited uses."
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Icon",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "yd_accessory_auto_fire_safety"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconEquipment",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "yd_accessory_auto_fire_safety"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconEquipmentDisabled",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "yd_accessory_auto_fire_safety"
+            }
+          }
+        },
+        {
+          "op": "Append",
+          "fieldPath": "SkillsGranted",
+          "value": {
+            "kind": "TemplateReference",
+            "reference": {
+              "templateType": "SkillTemplate",
+              "templateId": "passive.yd_k08_auto_fire43"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "TradeValue",
+          "value": {
+            "kind": "Int32",
+            "int32": 25
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "BlackMarketMaxQuantity",
+          "value": {
+            "kind": "Int32",
+            "int32": 1
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Rarity",
+          "value": {
+            "kind": "Int32",
+            "int32": 20
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "MinCampaignProgress",
+          "value": {
+            "kind": "Int32",
+            "int32": 0
+          }
+        }
+      ]
+    },
+    {
+      "templateType": "AccessoryTemplate",
+      "templateId": "accessory.yd_vehicle_balance_indicator",
+      "set": [
+        {
+          "op": "Set",
+          "fieldPath": "SlotType",
+          "value": {
+            "kind": "Enum",
+            "enumType": "ItemSlot",
+            "enumValue": "VehicleAccessory"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Id",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "accessory.yd_vehicle_balance_indicator"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Category",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "Enum",
+            "enumType": "LocaCategory",
+            "enumValue": "Items"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_FieldName",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Title"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Vertical Stabilizer"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Id",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "accessory.yd_vehicle_balance_indicator"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Category",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "Enum",
+            "enumType": "LocaCategory",
+            "enumValue": "Items"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_FieldName",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Description"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Out in the frontier colonies, what passes for a road on the map is often little more than a pair of ruts. Gunners know this better than anyone.\n\nIncreases Accuracy by 10% for compatible equipment."
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Icon",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "yd_accessory_balance_indicator"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconEquipment",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "yd_accessory_balance_indicator"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconEquipmentDisabled",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "yd_accessory_balance_indicator"
+            }
+          }
+        },
+        {
+          "op": "Append",
+          "fieldPath": "SkillsGranted",
+          "value": {
+            "kind": "TemplateReference",
+            "reference": {
+              "templateType": "SkillTemplate",
+              "templateId": "passive.yd_k08_balance35"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "TradeValue",
+          "value": {
+            "kind": "Int32",
+            "int32": 25
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "BlackMarketMaxQuantity",
+          "value": {
+            "kind": "Int32",
+            "int32": 1
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Rarity",
+          "value": {
+            "kind": "Int32",
+            "int32": 20
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "MinCampaignProgress",
+          "value": {
+            "kind": "Int32",
+            "int32": 0
+          }
+        }
+      ]
+    },
+    {
+      "templateType": "AccessoryTemplate",
+      "templateId": "accessory.yd_vehicle_repair_parts",
+      "set": [
+        {
+          "op": "Set",
+          "fieldPath": "SlotType",
+          "value": {
+            "kind": "Enum",
+            "enumType": "ItemSlot",
+            "enumValue": "VehicleAccessory"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Id",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "accessory.yd_vehicle_repair_parts"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Category",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "Enum",
+            "enumType": "LocaCategory",
+            "enumValue": "Items"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_FieldName",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Title"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Repair Parts"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Id",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "accessory.yd_vehicle_repair_parts"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Category",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "Enum",
+            "enumType": "LocaCategory",
+            "enumValue": "Items"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_FieldName",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Description"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "On the frontier, waiting for spare parts to arrive from orbit often takes longer than fixing the vehicle itself. Veteran crews always make room for a box.\n\nGrants Clear Defects. Costs 80 AP per use. Limited to 2 uses. Cannot extinguish fires or restore HP or armor."
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Icon",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "yd_accessory_repair_parts"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconEquipment",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "yd_accessory_repair_parts"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconEquipmentDisabled",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "yd_accessory_repair_parts"
+            }
+          }
+        },
+        {
+          "op": "Append",
+          "fieldPath": "SkillsGranted",
+          "value": {
+            "kind": "TemplateReference",
+            "reference": {
+              "templateType": "SkillTemplate",
+              "templateId": "special.yd_k08_repair17_review"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconSkillBar",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "yd_accessory_repair_parts"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconSkillBarDisabled",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "yd_accessory_repair_parts"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "TradeValue",
+          "value": {
+            "kind": "Int32",
+            "int32": 25
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "BlackMarketMaxQuantity",
+          "value": {
+            "kind": "Int32",
+            "int32": 1
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Rarity",
+          "value": {
+            "kind": "Int32",
+            "int32": 20
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "MinCampaignProgress",
+          "value": {
+            "kind": "Int32",
+            "int32": 0
+          }
+        }
+      ]
+    },
+    {
+      "templateType": "AccessoryTemplate",
+      "templateId": "accessory.yd_vehicle_cloud_symbol",
+      "set": [
+        {
+          "op": "Set",
+          "fieldPath": "SlotType",
+          "value": {
+            "kind": "Enum",
+            "enumType": "ItemSlot",
+            "enumValue": "VehicleAccessory"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Id",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "accessory.yd_vehicle_cloud_symbol"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Category",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "Enum",
+            "enumType": "LocaCategory",
+            "enumValue": "Items"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_FieldName",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Title"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Automatic Smoke Dispenser"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Id",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "accessory.yd_vehicle_cloud_symbol"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Category",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "Enum",
+            "enumType": "LocaCategory",
+            "enumValue": "Items"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_FieldName",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Description"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Tank crews are fond of this device. The infantry stumbling blindly along behind them tend to have a different opinion.\n\nWhen cumulative HP loss in a round exceeds 20% of maximum HP, releases smoke on the current tile and all eight adjacent tiles. Armor loss does not count. The counter resets after each activation. Up to 3 activations per battle, with no limit per round."
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Icon",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "yd_accessory_cloud_symbol"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconEquipment",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "yd_accessory_cloud_symbol"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconEquipmentDisabled",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "yd_accessory_cloud_symbol"
+            }
+          }
+        },
+        {
+          "op": "Append",
+          "fieldPath": "SkillsGranted",
+          "value": {
+            "kind": "TemplateReference",
+            "reference": {
+              "templateType": "SkillTemplate",
+              "templateId": "passive.yd_k08_cloud_quota39"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "TradeValue",
+          "value": {
+            "kind": "Int32",
+            "int32": 25
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "BlackMarketMaxQuantity",
+          "value": {
+            "kind": "Int32",
+            "int32": 1
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Rarity",
+          "value": {
+            "kind": "Int32",
+            "int32": 20
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "MinCampaignProgress",
+          "value": {
+            "kind": "Int32",
+            "int32": 0
+          }
+        }
+      ]
+    },
+    {
+      "templateType": "SkillTemplate",
+      "templateId": "special.yd_k08_repair17_review",
+      "set": [
+        {
+          "op": "Set",
+          "fieldPath": "m_Id",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "special.yd_k08_repair17_review"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Category",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "Enum",
+            "enumType": "LocaCategory",
+            "enumValue": "Skills"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_FieldName",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Title"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Clear Defects"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Id",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "special.yd_k08_repair17_review"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Category",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "Enum",
+            "enumType": "LocaCategory",
+            "enumValue": "Skills"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_FieldName",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Description"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Clear non-fire defects. Costs 80 AP. Limited to 2 uses. Does not restore HP or armor."
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Type",
+          "value": {
+            "kind": "Enum",
+            "enumType": "SkillType",
+            "enumValue": "Active"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "ActionPointCost",
+          "value": {
+            "kind": "Int32",
+            "int32": 80
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IsLimitedUses",
+          "value": {
+            "kind": "Boolean",
+            "boolean": true
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Uses",
+          "value": {
+            "kind": "Int32",
+            "int32": 2
+          }
+        },
+        {
+          "op": "Clear",
+          "fieldPath": "EventHandlers"
+        },
+        {
+          "op": "Append",
+          "fieldPath": "EventHandlers",
+          "value": {
+            "kind": "TypeConstruction",
+            "typeConstruction": {
+              "typeName": "Il2CppMenace.Tactical.Skills.Effects.RemoveSkill",
+              "operations": [
+                {
+                  "op": "Set",
+                  "fieldPath": "Event",
+                  "value": {
+                    "kind": "Enum",
+                    "enumType": "RemoveTrigger",
+                    "enumValue": "OnUse"
+                  }
+                },
+                {
+                  "op": "Append",
+                  "fieldPath": "SkillsToRemove",
+                  "value": {
+                    "kind": "TemplateReference",
+                    "reference": {
+                      "templateType": "SkillTemplate",
+                      "templateId": "damage_effect.armor_damaged"
+                    }
+                  }
+                },
+                {
+                  "op": "Append",
+                  "fieldPath": "SkillsToRemove",
+                  "value": {
+                    "kind": "TemplateReference",
+                    "reference": {
+                      "templateType": "SkillTemplate",
+                      "templateId": "damage_effect.autoloader_damaged"
+                    }
+                  }
+                },
+                {
+                  "op": "Append",
+                  "fieldPath": "SkillsToRemove",
+                  "value": {
+                    "kind": "TemplateReference",
+                    "reference": {
+                      "templateType": "SkillTemplate",
+                      "templateId": "damage_effect.autoloader_jammed"
+                    }
+                  }
+                },
+                {
+                  "op": "Append",
+                  "fieldPath": "SkillsToRemove",
+                  "value": {
+                    "kind": "TemplateReference",
+                    "reference": {
+                      "templateType": "SkillTemplate",
+                      "templateId": "damage_effect.controls_overloaded"
+                    }
+                  }
+                },
+                {
+                  "op": "Append",
+                  "fieldPath": "SkillsToRemove",
+                  "value": {
+                    "kind": "TemplateReference",
+                    "reference": {
+                      "templateType": "SkillTemplate",
+                      "templateId": "damage_effect.crew_injured"
+                    }
+                  }
+                },
+                {
+                  "op": "Append",
+                  "fieldPath": "SkillsToRemove",
+                  "value": {
+                    "kind": "TemplateReference",
+                    "reference": {
+                      "templateType": "SkillTemplate",
+                      "templateId": "damage_effect.crew_shaken"
+                    }
+                  }
+                },
+                {
+                  "op": "Append",
+                  "fieldPath": "SkillsToRemove",
+                  "value": {
+                    "kind": "TemplateReference",
+                    "reference": {
+                      "templateType": "SkillTemplate",
+                      "templateId": "damage_effect.critical_hit"
+                    }
+                  }
+                },
+                {
+                  "op": "Append",
+                  "fieldPath": "SkillsToRemove",
+                  "value": {
+                    "kind": "TemplateReference",
+                    "reference": {
+                      "templateType": "SkillTemplate",
+                      "templateId": "damage_effect.engine_damaged"
+                    }
+                  }
+                },
+                {
+                  "op": "Append",
+                  "fieldPath": "SkillsToRemove",
+                  "value": {
+                    "kind": "TemplateReference",
+                    "reference": {
+                      "templateType": "SkillTemplate",
+                      "templateId": "damage_effect.engine_destroyed"
+                    }
+                  }
+                },
+                {
+                  "op": "Append",
+                  "fieldPath": "SkillsToRemove",
+                  "value": {
+                    "kind": "TemplateReference",
+                    "reference": {
+                      "templateType": "SkillTemplate",
+                      "templateId": "damage_effect.light_weapon_system_damage"
+                    }
+                  }
+                },
+                {
+                  "op": "Append",
+                  "fieldPath": "SkillsToRemove",
+                  "value": {
+                    "kind": "TemplateReference",
+                    "reference": {
+                      "templateType": "SkillTemplate",
+                      "templateId": "damage_effect.medium_weapon_system_damage"
+                    }
+                  }
+                },
+                {
+                  "op": "Append",
+                  "fieldPath": "SkillsToRemove",
+                  "value": {
+                    "kind": "TemplateReference",
+                    "reference": {
+                      "templateType": "SkillTemplate",
+                      "templateId": "damage_effect.optics_damaged"
+                    }
+                  }
+                },
+                {
+                  "op": "Append",
+                  "fieldPath": "SkillsToRemove",
+                  "value": {
+                    "kind": "TemplateReference",
+                    "reference": {
+                      "templateType": "SkillTemplate",
+                      "templateId": "damage_effect.steering_damaged"
+                    }
+                  }
+                },
+                {
+                  "op": "Append",
+                  "fieldPath": "SkillsToRemove",
+                  "value": {
+                    "kind": "TemplateReference",
+                    "reference": {
+                      "templateType": "SkillTemplate",
+                      "templateId": "damage_effect.weapon_system_destroyed"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Icon",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "yd_accessory_repair_parts"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconDisabled",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "yd_accessory_repair_parts"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "templateType": "SkillTemplate",
+      "templateId": "passive.yd_k08_balance35",
+      "set": [
+        {
+          "op": "Set",
+          "fieldPath": "m_Id",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "passive.yd_k08_balance35"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Category",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "Enum",
+            "enumType": "LocaCategory",
+            "enumValue": "Skills"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_FieldName",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Title"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Vertical Stabilizer"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Id",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "passive.yd_k08_balance35"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Category",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "Enum",
+            "enumType": "LocaCategory",
+            "enumValue": "Skills"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_FieldName",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Description"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Provides the Smart Gun Link bonus of 10% with the same equipment eligibility."
+          }
+        }
+      ]
+    },
+    {
+      "templateType": "SkillTemplate",
+      "templateId": "passive.yd_k08_auto_fire43",
+      "set": [
+        {
+          "op": "Set",
+          "fieldPath": "m_Id",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "passive.yd_k08_auto_fire43"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Category",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "Enum",
+            "enumType": "LocaCategory",
+            "enumValue": "Skills"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_FieldName",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Title"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Automatic Fire Extinguisher"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Id",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "passive.yd_k08_auto_fire43"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Category",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "Enum",
+            "enumType": "LocaCategory",
+            "enumValue": "Skills"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_FieldName",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Description"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Automatically extinguishes small, medium and large fires. Unlimited uses."
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Icon",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "yd_accessory_auto_fire_safety"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IsActive",
+          "value": {
+            "kind": "Boolean",
+            "boolean": false
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IsHidden",
+          "value": {
+            "kind": "Boolean",
+            "boolean": false
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IsStacking",
+          "value": {
+            "kind": "Boolean",
+            "boolean": false
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IsLimitedUses",
+          "value": {
+            "kind": "Boolean",
+            "boolean": false
+          }
+        },
+        {
+          "op": "Clear",
+          "fieldPath": "EventHandlers"
+        },
+        {
+          "op": "Append",
+          "fieldPath": "EventHandlers",
+          "value": {
+            "kind": "TypeConstruction",
+            "typeConstruction": {
+              "typeName": "Il2CppMenace.Tactical.Skills.Effects.PurgeSkill",
+              "operations": [
+                {
+                  "op": "Set",
+                  "fieldPath": "Skill",
+                  "value": {
+                    "kind": "TemplateReference",
+                    "reference": {
+                      "templateType": "SkillTemplate",
+                      "templateId": "damage_effect.small_fire"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "op": "Append",
+          "fieldPath": "EventHandlers",
+          "value": {
+            "kind": "TypeConstruction",
+            "typeConstruction": {
+              "typeName": "Il2CppMenace.Tactical.Skills.Effects.PurgeSkill",
+              "operations": [
+                {
+                  "op": "Set",
+                  "fieldPath": "Skill",
+                  "value": {
+                    "kind": "TemplateReference",
+                    "reference": {
+                      "templateType": "SkillTemplate",
+                      "templateId": "damage_effect.medium_fire"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "op": "Append",
+          "fieldPath": "EventHandlers",
+          "value": {
+            "kind": "TypeConstruction",
+            "typeConstruction": {
+              "typeName": "Il2CppMenace.Tactical.Skills.Effects.PurgeSkill",
+              "operations": [
+                {
+                  "op": "Set",
+                  "fieldPath": "Skill",
+                  "value": {
+                    "kind": "TemplateReference",
+                    "reference": {
+                      "templateType": "SkillTemplate",
+                      "templateId": "damage_effect.big_fire"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "templateType": "SkillTemplate",
+      "templateId": "passive.yd_k08_cloud_quota39",
+      "set": [
+        {
+          "op": "Set",
+          "fieldPath": "m_Id",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "passive.yd_k08_cloud_quota39"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Category",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "Enum",
+            "enumType": "LocaCategory",
+            "enumValue": "Skills"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_FieldName",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Title"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Automatic Smoke Dispenser"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Id",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "passive.yd_k08_cloud_quota39"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Category",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "Enum",
+            "enumType": "LocaCategory",
+            "enumValue": "Skills"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_FieldName",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Description"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "When cumulative HP loss in one round exceeds 20% of maximum HP, smoke covers the current tile and all eight adjacent tiles. Armor loss does not count. The total resets after each use. Up to $1 uses per battle, with no limit per round."
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_AllowPlaceholders",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "Boolean",
+            "boolean": true
+          }
+        },
+        {
+          "op": "Clear",
+          "fieldPath": "m_Placeholders",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ]
+        },
+        {
+          "op": "Append",
+          "fieldPath": "m_Placeholders",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "3"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Icon",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "yd_accessory_cloud_symbol"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IsActive",
+          "value": {
+            "kind": "Boolean",
+            "boolean": false
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IsHidden",
+          "value": {
+            "kind": "Boolean",
+            "boolean": false
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IsStacking",
+          "value": {
+            "kind": "Boolean",
+            "boolean": false
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IsLimitedUses",
+          "value": {
+            "kind": "Boolean",
+            "boolean": false
+          }
+        },
+        {
+          "op": "Clear",
+          "fieldPath": "EventHandlers"
+        },
+        {
+          "op": "Append",
+          "fieldPath": "EventHandlers",
+          "value": {
+            "kind": "TypeConstruction",
+            "typeConstruction": {
+              "typeName": "YDAccessoryDisplay:K08Cloud43",
+              "operations": [
+                {
+                  "op": "Set",
+                  "fieldPath": "MaxUses",
+                  "value": {
+                    "kind": "Int32",
+                    "int32": 3
+                  }
+                },
+                {
+                  "op": "Set",
+                  "fieldPath": "RestoreUsesPerRound",
+                  "value": {
+                    "kind": "Boolean",
+                    "boolean": false
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "templateClones": [
+    {
+      "templateType": "AccessoryTemplate",
+      "cloneId": "accessory.yd_vehicle_auto_fire_safety"
+    },
+    {
+      "templateType": "AccessoryTemplate",
+      "cloneId": "accessory.yd_vehicle_balance_indicator"
+    },
+    {
+      "templateType": "AccessoryTemplate",
+      "cloneId": "accessory.yd_vehicle_repair_parts"
+    },
+    {
+      "templateType": "AccessoryTemplate",
+      "cloneId": "accessory.yd_vehicle_cloud_symbol"
+    },
+    {
+      "templateType": "SkillTemplate",
+      "sourceId": "special.vehicle_extinguish_fire",
+      "cloneId": "special.yd_k08_repair17_review"
+    },
+    {
+      "templateType": "SkillTemplate",
+      "sourceId": "passive.smart_gun_link",
+      "cloneId": "passive.yd_k08_balance35"
+    },
+    {
+      "templateType": "SkillTemplate",
+      "sourceId": "passive.vehicle_mobility_backup_system",
+      "cloneId": "passive.yd_k08_auto_fire43"
+    },
+    {
+      "templateType": "SkillTemplate",
+      "sourceId": "passive.vehicle_mobility_backup_system",
+      "cloneId": "passive.yd_k08_cloud_quota39"
+    }
+  ]
+}

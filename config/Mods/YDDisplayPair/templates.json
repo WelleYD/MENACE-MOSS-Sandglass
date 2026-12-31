@@ -1,0 +1,106 @@
+{
+  "templatePatches": [
+    {
+      "templateType": "ModularVehicleWeaponTemplate",
+      "templateId": "mod_weapon.heavy.ydmoss_display_01",
+      "set": [
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "75mm Tank Gun"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "ShortName"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "MOSS75"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "The 75mm gun is a common fit on the MOSS. Its modest supply requirements make it one of the few things tank commanders and quartermasters agree on.\n\nEach shot costs 40 AP."
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Icon",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "ydmoss75/moss75"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconEquipment",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "ydmoss75/moss75_equipment"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconEquipmentDisabled",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "ydmoss75/moss75_equipment_disabled"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconSkillBar",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "ydmoss75/moss75_bar"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconSkillBarDisabled",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "ydmoss75/moss75_bar_disabled"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "templateClones": [
+    {
+      "templateType": "ModularVehicleWeaponTemplate",
+      "sourceId": "mod_weapon.heavy.cannon_long",
+      "cloneId": "mod_weapon.heavy.ydmoss_display_01"
+    }
+  ]
+}

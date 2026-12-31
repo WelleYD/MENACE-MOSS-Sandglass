@@ -1,0 +1,733 @@
+{
+  "templatePatches": [
+    {
+      "templateType": "SkillTemplate",
+      "templateId": "active.mod.ydsandglassg07_at88_01",
+      "set": [
+        {
+          "op": "Set",
+          "fieldPath": "ActionPointCost",
+          "value": {
+            "kind": "Int32",
+            "int32": 80
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Uses",
+          "value": {
+            "kind": "Int32",
+            "int32": 12
+          }
+        }
+      ]
+    },
+    {
+      "templateType": "SkillTemplate",
+      "templateId": "active.mod.ydsandglassg07_at88_02",
+      "set": [
+        {
+          "op": "Set",
+          "fieldPath": "ActionPointCost",
+          "value": {
+            "kind": "Int32",
+            "int32": 80
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Uses",
+          "value": {
+            "kind": "Int32",
+            "int32": 12
+          }
+        }
+      ]
+    },
+    {
+      "templateType": "ModularVehicleWeaponTemplate",
+      "templateId": "mod_weapon.heavy.ydsandglassg07_display_01",
+      "set": [
+        {
+          "op": "Set",
+          "fieldPath": "SkillsGranted",
+          "index": 0,
+          "value": {
+            "kind": "TemplateReference",
+            "reference": {
+              "templateType": "SkillTemplate",
+              "templateId": "active.mod.ydsandglassg07_at88_01"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "SkillsGranted",
+          "index": 1,
+          "value": {
+            "kind": "TemplateReference",
+            "reference": {
+              "templateType": "SkillTemplate",
+              "templateId": "active.mod.ydsandglassg07_at88_02"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Icon",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "ydsandglassg07/at88"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconEquipment",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "ydsandglassg07/at88_equipment"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconEquipmentDisabled",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "ydsandglassg07/at88_equipment_disabled"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "88mm Tank Gun"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "ShortName"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "AT88"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "The long-barreled 88mm gun is one of the Sandglass's most distinctive features. Its report echoes through empty colony streets long after the shot.\n\nEach shot costs 80 AP.\nCannot be mounted on IFVs or troop carriers."
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Supplies",
+          "descent": [
+            {
+              "field": "DeployCosts"
+            }
+          ],
+          "value": {
+            "kind": "Int32",
+            "int32": 100
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "TradeValue",
+          "value": {
+            "kind": "Int32",
+            "int32": 120
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Rarity",
+          "value": {
+            "kind": "Int32",
+            "int32": 40
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "MinCampaignProgress",
+          "value": {
+            "kind": "Int32",
+            "int32": 0
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "BlackMarketMaxQuantity",
+          "value": {
+            "kind": "Int32",
+            "int32": 1
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Damage",
+          "value": {
+            "kind": "Single",
+            "single": 300
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "ArmorPenetration",
+          "value": {
+            "kind": "Single",
+            "single": 300
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "DamageToArmorDurability",
+          "value": {
+            "kind": "Single",
+            "single": 200
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "MinRange",
+          "value": {
+            "kind": "Int32",
+            "int32": 1
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IdealRange",
+          "value": {
+            "kind": "Int32",
+            "int32": 8
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "MaxRange",
+          "value": {
+            "kind": "Int32",
+            "int32": 14
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "AccuracyBonus",
+          "value": {
+            "kind": "Single",
+            "single": 10
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Suppression",
+          "value": {
+            "kind": "Single",
+            "single": 100
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "DamageDropoff",
+          "value": {
+            "kind": "Single",
+            "single": -1.5
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "AccuracyDropoff",
+          "value": {
+            "kind": "Single",
+            "single": -3
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "ArmorPenetrationDropoff",
+          "value": {
+            "kind": "Single",
+            "single": -2
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "DamageToArmorDurabilityMult",
+          "value": {
+            "kind": "Single",
+            "single": 1
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "DamageToArmorDurabilityDropoff",
+          "value": {
+            "kind": "Single",
+            "single": 0
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconSkillBar",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "ydsandglassg07/at88_bar"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconSkillBarDisabled",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "ydsandglassg07/at88_bar_disabled"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "templateType": "EntityTemplate",
+      "templateId": "player_vehicle.ydsandglassg07_mbt",
+      "set": [
+        {
+          "op": "Set",
+          "fieldPath": "Prefabs",
+          "index": 0,
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "YDSandglassG07/Hull"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "ModularVehicle",
+          "value": {
+            "kind": "TemplateReference",
+            "reference": {
+              "templateType": "ModularVehicleTemplate",
+              "templateId": "modular_vehicle_ydsandglassg07_display"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Heavy Tank Sandglass"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "The Sandglass is a slow, heavily armored tank. Marines walking behind one rarely complain about the pace."
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "HitpointsPerElement",
+          "descent": [
+            {
+              "field": "Properties"
+            }
+          ],
+          "value": {
+            "kind": "Int32",
+            "int32": 750
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Armor",
+          "descent": [
+            {
+              "field": "Properties"
+            }
+          ],
+          "value": {
+            "kind": "Int32",
+            "int32": 280
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "ArmorSide",
+          "descent": [
+            {
+              "field": "Properties"
+            }
+          ],
+          "value": {
+            "kind": "Int32",
+            "int32": 180
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "ArmorBack",
+          "descent": [
+            {
+              "field": "Properties"
+            }
+          ],
+          "value": {
+            "kind": "Int32",
+            "int32": 130
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "ArmorDurabilityPerElement",
+          "descent": [
+            {
+              "field": "Properties"
+            }
+          ],
+          "value": {
+            "kind": "Single",
+            "single": 1000
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "ActionPoints",
+          "descent": [
+            {
+              "field": "Properties"
+            }
+          ],
+          "value": {
+            "kind": "Int32",
+            "int32": 100
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "AdditionalMovementCost",
+          "descent": [
+            {
+              "field": "Properties"
+            }
+          ],
+          "value": {
+            "kind": "Int32",
+            "int32": 6
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "AdditionalTurningCost",
+          "descent": [
+            {
+              "field": "Properties"
+            }
+          ],
+          "value": {
+            "kind": "Int32",
+            "int32": 2
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "APEnterCost",
+          "descent": [
+            {
+              "field": "Properties"
+            }
+          ],
+          "value": {
+            "kind": "Int32",
+            "int32": 30
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "APLeaveCost",
+          "descent": [
+            {
+              "field": "Properties"
+            }
+          ],
+          "value": {
+            "kind": "Int32",
+            "int32": 30
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Discipline",
+          "descent": [
+            {
+              "field": "Properties"
+            }
+          ],
+          "value": {
+            "kind": "Single",
+            "single": 80
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Vision",
+          "descent": [
+            {
+              "field": "Properties"
+            }
+          ],
+          "value": {
+            "kind": "Int32",
+            "int32": 8
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Detection",
+          "descent": [
+            {
+              "field": "Properties"
+            }
+          ],
+          "value": {
+            "kind": "Int32",
+            "int32": 0
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Concealment",
+          "descent": [
+            {
+              "field": "Properties"
+            }
+          ],
+          "value": {
+            "kind": "Int32",
+            "int32": -4
+          }
+        }
+      ]
+    },
+    {
+      "templateType": "VehicleItemTemplate",
+      "templateId": "vehicle.chassis_ydsandglassg07_mbt",
+      "set": [
+        {
+          "op": "Set",
+          "fieldPath": "EntityTemplate",
+          "value": {
+            "kind": "TemplateReference",
+            "reference": {
+              "templateType": "EntityTemplate",
+              "templateId": "player_vehicle.ydsandglassg07_mbt"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Icon",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "ydsandglassg07/chassis"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconEquipment",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "ydsandglassg07/chassis_equipment"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconEquipmentDisabled",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "ydsandglassg07/chassis_equipment_disabled"
+            }
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Heavy Tank Sandglass"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "ShortName"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Sandglass HT Chassis"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "The Sandglass is a slow, heavily armored tank. Marines walking behind one rarely complain about the pace."
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "AccessorySlots",
+          "value": {
+            "kind": "Int32",
+            "int32": 3
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_Supplies",
+          "descent": [
+            {
+              "field": "DeployCosts"
+            }
+          ],
+          "value": {
+            "kind": "Int32",
+            "int32": 550
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "TradeValue",
+          "value": {
+            "kind": "Int32",
+            "int32": 600
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "Rarity",
+          "value": {
+            "kind": "Int32",
+            "int32": 50
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "MinCampaignProgress",
+          "value": {
+            "kind": "Int32",
+            "int32": 0
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "BlackMarketMaxQuantity",
+          "value": {
+            "kind": "Int32",
+            "int32": 1
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "IconSkillBar",
+          "value": {
+            "kind": "AssetReference",
+            "asset": {
+              "name": "ydsandglassg07/chassis_bar"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "templateClones": [
+    {
+      "templateType": "SkillTemplate",
+      "sourceId": "active.mod.shoot_apfsds_tank_gun_mgs",
+      "cloneId": "active.mod.ydsandglassg07_at88_01"
+    },
+    {
+      "templateType": "SkillTemplate",
+      "sourceId": "active.mod.twinfire.shoot_apfds_tank_gun_mgs",
+      "cloneId": "active.mod.ydsandglassg07_at88_02"
+    },
+    {
+      "templateType": "ModularVehicleWeaponTemplate",
+      "sourceId": "mod_weapon.heavy.cannon_long",
+      "cloneId": "mod_weapon.heavy.ydsandglassg07_display_01"
+    },
+    {
+      "templateType": "ModularVehicleTemplate",
+      "sourceId": "modular_vehicle_battle_tank",
+      "cloneId": "modular_vehicle_ydsandglassg07_display"
+    },
+    {
+      "templateType": "EntityTemplate",
+      "sourceId": "player_vehicle.modular_mbt_battle_tank",
+      "cloneId": "player_vehicle.ydsandglassg07_mbt"
+    },
+    {
+      "templateType": "VehicleItemTemplate",
+      "sourceId": "vehicle.chassis_mbt_battle_tank",
+      "cloneId": "vehicle.chassis_ydsandglassg07_mbt"
+    }
+  ]
+}

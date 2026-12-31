@@ -1,0 +1,28 @@
+MOSS and Sandglass for MENACE | Market01 RC2
+Copyright (C) 2026 GaoHuan93
+SPDX-License-Identifier: GPL-3.0-only
+
+This program is free software. You can redistribute it and/or modify it
+under the terms of the GNU General Public License as published by the
+Free Software Foundation, version 3 of the License.
+
+This program is distributed in the hope that it will be useful, but
+WITHOUT ANY WARRANTY, without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General
+Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program. If not, see <https://www.gnu.org/licenses/>.
+
+The program covers the original C# code for YDPreCHost01, YD.Fleet04,
+YD.K08.Data43 and YD.K08.Handlers43, their build and table tools, and
+the accompanying program configuration in config/. The grant applies
+to the author's contributions. Preserve the applicable upstream notices.
+
+The original artwork has separate terms in LICENSE-ASSETS.en.md and
+LICENSE-ASSETS.zh-CN.md. Those terms apply only to artwork. They add no
+conditions to the program license. Other rights remain with their owners.
+See THIRD-PARTY-NOTICES.txt for Jiangyu credits and Unity notices.
+
+Market01 RC2 对应的自有程序采用 GNU GPL 第 3 版授权，详见 LICENSE。
+自有美术的独立条款见 LICENSE-ASSETS.zh-CN.md，不限制代码的 GPL 权利。

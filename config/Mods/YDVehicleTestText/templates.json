@@ -1,0 +1,82 @@
+{
+  "templatePatches": [
+    {
+      "templateType": "VehicleItemTemplate",
+      "templateId": "vehicle.chassis_ydmoss_mbt",
+      "set": [
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Medium Tank MOSS"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "ShortName"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "MOSS"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "The MOSS is a nimble medium tank. Most colony streets were laid out for freight haulers, a fact heavy tank drivers know all too well."
+          }
+        }
+      ]
+    },
+    {
+      "templateType": "EntityTemplate",
+      "templateId": "player_vehicle.ydmoss_mbt",
+      "set": [
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Title"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "Medium Tank MOSS"
+          }
+        },
+        {
+          "op": "Set",
+          "fieldPath": "m_DefaultTranslation",
+          "descent": [
+            {
+              "field": "Description"
+            }
+          ],
+          "value": {
+            "kind": "String",
+            "string": "The MOSS is a nimble medium tank. Most colony streets were laid out for freight haulers, a fact heavy tank drivers know all too well."
+          }
+        }
+      ]
+    }
+  ],
+  "templateClones": []
+}

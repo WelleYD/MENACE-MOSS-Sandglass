@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.cs -text
+/LICENSE -text
+*.po -text
+*.pot -text
+/config/** -text

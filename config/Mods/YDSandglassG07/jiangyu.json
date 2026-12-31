@@ -1,0 +1,16 @@
+{
+  "name": "YDSandglassG07",
+  "version": "0.2.0",
+  "depends": [
+    "Jiangyu >= 1.5.0",
+    "YDDisplayPair == 0.1.0"
+  ],
+  "compiledForUnity": "6000.0.82f1",
+  "compiledForJiangyu": "1.5.0",
+  "additionPrefabs": [
+    "ydsandglassg07__at88",
+    "ydsandglassg07__hull",
+    "ydsandglassg07__sg17"
+  ],
+  "textureReplacements": []
+}

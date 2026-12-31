@@ -1,0 +1,11 @@
+{
+  "name": "YDVehicleTestText",
+  "version": "0.2.0",
+  "depends": [
+    "Jiangyu >= 1.5.0",
+    "YDMoss"
+  ],
+  "compiledForUnity": "6000.0.82f1",
+  "compiledForJiangyu": "1.5.0",
+  "textureReplacements": []
+}

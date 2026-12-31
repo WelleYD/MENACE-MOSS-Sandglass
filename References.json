@@ -1,0 +1,33 @@
+{
+  "pwsh": "7.6.9",
+  "roslyn": "5.0.0.0",
+  "dotnet": "10.0.405",
+  "inputs": {
+    "jiangyu-cli-win-x64.zip": "c20604132c21e0c894337721d2812c5ba4e00b60366ebf45c0bcb15545b37fd9",
+    "MelonLoader/Il2CppAssemblies/Assembly-CSharp.dll": "a3446c1e283632f10e7ec26a7bd7e8462f0a6988213a8cc513e5067c58364c51",
+    "MelonLoader/Il2CppAssemblies/Il2Cppmscorlib.dll": "fc58bbc73cbda3ef7ab792a3deecbb11701b23e328fb403dfc22f73c721b65d8",
+    "MelonLoader/Il2CppAssemblies/Il2CppSirenix.Serialization.dll": "fe0ccd069c6ae78ea82eb7abb6585d6bfb7f5b306f357a618259f91378973286",
+    "MelonLoader/Il2CppAssemblies/UnityEngine.AnimationModule.dll": "a8650aad9b6a67db507079bc5bca31fcdecf8a0128dace797299cc69472d9285",
+    "MelonLoader/Il2CppAssemblies/UnityEngine.AssetBundleModule.dll": "9167cbe5ec7eca94aa1f1a8742b0ecfb39a36dfd4c266de9710f66600021e794",
+    "MelonLoader/Il2CppAssemblies/UnityEngine.CoreModule.dll": "d4e680a2e844054509eed74703ee3460ddf0b694ad35a4a96916d4f5ac1c7ef0",
+    "MelonLoader/Il2CppAssemblies/UnityEngine.IMGUIModule.dll": "b83d9ecd6e6b5d2e3ef061bbc2f16500a7e5f3da5fff5745ee3808b397ca580f",
+    "MelonLoader/Il2CppAssemblies/UnityEngine.ParticleSystemModule.dll": "7cbc57c8229a7ef8fb783515bb8ec2e7e8be588cf97bf1672980a96653765aae",
+    "MelonLoader/Il2CppAssemblies/UnityEngine.PhysicsModule.dll": "109932c981029b599f9ac674c463a74ad8912634b47debeabae4bd83e06e2fc9",
+    "MelonLoader/Il2CppAssemblies/UnityEngine.UIElementsModule.dll": "de11e50f1d09675be1648a88b03cc6014bc9237b0cca584ffa958786276ac93d",
+    "MelonLoader/net6/Il2CppInterop.Runtime.dll": "3878ce0ba0c60385f76f2ba37e07ad0ee3649d019703aec8695db3402abeedd7",
+    "MelonLoader/net6/MelonLoader.dll": "bdd43dc0f3893c208c95389b863ab61c967ae14204da0dd8051647e754c8709b",
+    "MelonLoader/net6/UnityEngine.Il2CppAssetBundleManager.dll": "eed31c8c3795f2219e1e3e6982ac190eea9f8f2fd7d2319de8f152e6d6e8c7de",
+    "microsoft.netcore.app.ref.6.0.36.nupkg": "f4b66056820517ca8dc94bbc91d26b6062eeb4c17f70bd8af361cddb2c30971f"
+  },
+  "sdk": {
+    "Jiangyu.Sdk.Analyzers.dll": "f831ea6b2265ed78074114e2372f575207556d018ae2a85b6420d070d9fd2238",
+    "Jiangyu.Sdk.dll": "9bcf0006f3c1e01733f2ef9e2074f1696189e85754cfc4906216d7e59d70ad17",
+    "Jiangyu.Sdk.Menace.dll": "cef80175f801f67868a69c463f632dcd8d158d1645d8d82f1414405fd880ed76"
+  },
+  "tools": {
+    "dotnet.exe": "64a0b49be5cce1c90c1d980fc195eb851be503fc6c66a314df5ccfd06308b0cd",
+    "sdk/10.0.405/Roslyn/bincore/csc.dll": "74086c14eeabdd5d9ab7e071c39b2a83ce05e8d232a1aab95009ab56f50412cf",
+    "sdk/10.0.405/Roslyn/bincore/Microsoft.CodeAnalysis.dll": "c4c230051428190ace41d0f4deaafacbf351657e00214c7471c7f662fe1aa8b1",
+    "sdk/10.0.405/Roslyn/bincore/Microsoft.CodeAnalysis.CSharp.dll": "c3a4439b322218dffdab6a34139acdd322c39ae8f5e6f8953e64e02cb60344c0"
+  }
+}

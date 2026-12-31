@@ -1,0 +1,10 @@
+{
+  "name": "YDAccessoryDisplay",
+  "version": "0.1.1",
+  "depends": [
+    "Jiangyu >= 1.5.0"
+  ],
+  "compiledForUnity": "6000.0.82f1",
+  "compiledForJiangyu": "1.5.0",
+  "textureReplacements": []
+}
